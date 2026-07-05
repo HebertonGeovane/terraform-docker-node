@@ -1,0 +1,10 @@
+{
+  "name": "iac-node-devops",
+  "version": "1.0.0",
+  "description": "Projeto Iac DevOps Junior",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/app.test.js"
+  }
+}
